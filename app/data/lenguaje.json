@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "question": "¿Cuál es el sinónimo de 'efímero'?",
+    "options": ["Duradero", "Transitorio", "Permanente", "Eterno"],
+    "correctAnswer": 1
+  },
+  {
+    "id": 2,
+    "question": "En la oración 'El niño corre rápidamente', ¿qué función cumple 'rápidamente'?",
+    "options": ["Sustantivo", "Adjetivo", "Adverbio", "Verbo"],
+    "correctAnswer": 2
+  }
+]

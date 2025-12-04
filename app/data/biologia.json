@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "question": "¿Cuál es la función principal de los ribosomas?",
+    "options": ["Síntesis de lípidos", "Síntesis de proteínas", "Producción de energía", "Almacenamiento de información genética"],
+    "correctAnswer": 1
+  },
+  {
+    "id": 2,
+    "question": "¿Qué tipo de célula NO tiene núcleo definido?",
+    "options": ["Eucariota", "Procariota", "Animal", "Vegetal"],
+    "correctAnswer": 1
+  }
+]

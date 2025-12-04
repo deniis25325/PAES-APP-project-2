@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "question": "¿Cuál es el valor de x en la ecuación 2x + 5 = 13?",
+    "options": ["x = 4", "x = 8", "x = 3", "x = 9"],
+    "correctAnswer": 0
+  },
+  {
+    "id": 2,
+    "question": "Si un círculo tiene un radio de 5 cm, ¿cuál es su área? (usar π ≈ 3.14)",
+    "options": ["78.5 cm²", "31.4 cm²", "15.7 cm²", "62.8 cm²"],
+    "correctAnswer": 0
+  }
+]

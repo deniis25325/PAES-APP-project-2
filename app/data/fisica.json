@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "question": "¿Cuál es la fórmula de la velocidad?",
+    "options": ["v = d × t", "v = d / t", "v = t / d", "v = d + t"],
+    "correctAnswer": 1
+  },
+  {
+    "id": 2,
+    "question": "¿Cuál es la unidad de medida de la fuerza en el Sistema Internacional?",
+    "options": ["Joule", "Newton", "Watt", "Pascal"],
+    "correctAnswer": 1
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "question": "¿Cuál es el símbolo químico del oro?",
+    "options": ["Go", "Au", "Ag", "Or"],
+    "correctAnswer": 1
+  },
+  {
+    "id": 2,
+    "question": "¿Cuántos protones tiene un átomo de carbono?",
+    "options": ["4", "6", "8", "12"],
+    "correctAnswer": 1
+  }
+]
